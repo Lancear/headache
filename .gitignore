@@ -1,0 +1,10 @@
+# Dependencies
+node_modules
+
+# Builds and Caches
+dist
+.wrangler
+
+# Environment
+.env
+.env*.local
