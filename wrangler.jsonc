@@ -1,0 +1,36 @@
+{
+  "$schema": "api/node_modules/wrangler/config-schema.json",
+  "name": "headache-app",
+  "compatibility_date": "2025-12-19",
+  "main": "api/src/index.ts",
+  "assets": {
+    "directory": "web/dist/",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api*"]
+  },
+  "d1_databases": [
+    {
+      "database_name": "headache-app-db",
+      "binding": "DB",
+      "migrations_dir": "api/src/db/migrations",
+      "database_id": "94324726-e87b-431d-a6a8-7365b2ad7cb7"
+    }
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "headache.lancear.dev",
+      "zone_name": "lancear.dev",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    }
+  }
+}

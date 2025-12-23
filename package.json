@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "build": "cd web && pnpm build",
+    "deploy": "npx wrangler deploy",
+    "create-migration": "npx wrangler d1 migrations create headache-app-db",
+    "migrate": "npx wrangler d1 migrations apply headache-app-db --remote"
+  }
+}
