@@ -1,7 +1,7 @@
 {
   "$schema": "api/node_modules/wrangler/config-schema.json",
   "name": "headache-app",
-  "compatibility_date": "2025-12-19",
+  "compatibility_date": "2025-12-17",
   "main": "api/src/index.ts",
   "assets": {
     "directory": "web/dist/",

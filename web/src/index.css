@@ -1,1 +1,15 @@
-@import 'tailwindcss';
+@import "tailwindcss";
+
+@layer components {
+  .card {
+    @apply p-2 bg-zinc-800 text-zinc-400 rounded;
+  }
+
+  .input {
+    @apply px-2 py-1 text-zinc-400 rounded hover:bg-zinc-400/5 focus-within:bg-zinc-400/5 focus:outline-0 transition-all;
+  }
+
+  .title-input {
+    @apply px-2 py-1 text-xl text-zinc-300 rounded hover:bg-zinc-300/5 focus-within:bg-zinc-300/5 focus:outline-0 transition-all;
+  }
+}

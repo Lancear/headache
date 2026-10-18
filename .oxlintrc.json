@@ -1,0 +1,47 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "eslint",
+    "oxc",
+    "unicorn",
+    "promise",
+    "import",
+    "typescript",
+    "jsx-a11y"
+  ],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "perf": "warn"
+  },
+  "rules": {
+    "no-alert": "error",
+    "no-var": "error",
+    "no-eval": "error",
+    "eqeqeq": "error",
+    "no-array-constructor": "error",
+    "no-redeclare": "error",
+    "no-throw-literal": "error",
+    "no-new-wrappers": "error",
+    "no-self-compare": "error",
+    "no-static-only-class": "error",
+    "avoid-new": "error",
+    "error-message": "error",
+    "filename-case": ["error", { "case": "kebabCase" }],
+    "no-null": "error",
+    "throw-new-error": "error",
+    "switch-case-braces": "error",
+    "numeric-separators-style": "error",
+    "prefer-for-of": "warn",
+    "no-magic-numbers": [
+      "warn",
+      {
+        "ignore": [
+          -1, -0.5, -0.1, 0, 0.1, 0.5, 1, 2, 5, 10, 60, 200, 201, 400, 404, 500
+        ]
+      }
+    ],
+    "no-fallthrough": "warn",
+    "no-unassigned-import": "off"
+  }
+}

@@ -1,8 +1,16 @@
 {
   "scripts": {
     "build": "cd web && pnpm build",
-    "deploy": "npx wrangler deploy",
-    "create-migration": "npx wrangler d1 migrations create headache-app-db",
-    "migrate": "npx wrangler d1 migrations apply headache-app-db --remote"
+    "deploy": "wrangler deploy",
+    "start": "cd web && pnpm start",
+    "lint": "oxlint --type-aware --type-check",
+    "create-migration": "wrangler d1 migrations create headache-app-db",
+    "migrate": "wrangler d1 migrations apply headache-app-db --remote",
+    "local:migrate": "wrangler d1 migrations apply headache-app-db --local"
+  },
+  "devDependencies": {
+    "oxlint": "^1.35.0",
+    "oxlint-tsgolint": "^0.10.0",
+    "wrangler": "^4.54.0"
   }
 }
